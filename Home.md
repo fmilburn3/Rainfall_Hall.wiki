@@ -6,7 +6,7 @@ Below are photos that will give you an idea of the build...
 
 ![](http://2.bp.blogspot.com/-E4Fy9_QWQDQ/VYUG76uV2AI/AAAAAAAAHBI/8TJuxI-dQSc/s1600/IMG_1318.JPG)
 
-http://3.bp.blogspot.com/-fnXJ7NtqX_w/VYUHD6dQoLI/AAAAAAAAHBQ/d6vEExJood8/s1600/IMG_1319.JPG
+![](http://3.bp.blogspot.com/-fnXJ7NtqX_w/VYUHD6dQoLI/AAAAAAAAHBQ/d6vEExJood8/s1600/IMG_1319.JPG)
 
 The sensor works by collecting rain in the funnel as shown in the top photographs.  The funnel has a known diameter and thus area.
 
